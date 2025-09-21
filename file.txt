@@ -1,0 +1,1 @@
+hello worldtouch file.txt && echo hello world > file.txt! BOOM Joking
